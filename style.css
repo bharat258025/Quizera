@@ -1,0 +1,106 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #7b2cbf; /* Static Purple Background */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+/* Quiz Box */
+.quiz-container {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 25px;
+  width: 340px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+  transition: transform 0.3s ease;
+}
+
+.quiz-container:hover {
+  transform: scale(1.02);
+}
+
+h1 {
+  text-align: center;
+  color: #5a189a;
+  font-weight: 700;
+  margin-bottom: 15px;
+  letter-spacing: 1px;
+}
+
+/* Question Section */
+#question-container {
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+#answer-container {
+  margin-bottom: 20px;
+}
+
+/* Answer Buttons */
+.answer-btn {
+  background-color: #4caf50;
+  color: white;
+  padding: 10px;
+  width: 100%;
+  margin: 6px 0;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  font-size: 15px;
+}
+
+.answer-btn:hover {
+  background-color: #45a049;
+  transform: translateY(-2px);
+}
+
+/* Next Button */
+#next-btn {
+  background-color: #008cba;
+  color: white;
+  padding: 10px;
+  width: 100%;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background 0.3s;
+}
+
+#next-btn:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+#next-btn:hover:not(:disabled) {
+  background-color: #006f9e;
+}
+
+/* Result Section */
+.hidden {
+  display: none;
+}
+
+#result-container {
+  text-align: center;
+}
+
+#restart-btn {
+  background-color: #f44336;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  width: 100%;
+  transition: background 0.3s;
+}
+
+#restart-btn:hover {
+  background-color: #d32f2f;
+}
