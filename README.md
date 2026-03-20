@@ -27,9 +27,9 @@ Each question has multiple options to choose from.
 After selecting answers, the app evaluates the responses.
 The final score is displayed at the end of the quiz.
 
-<img width="1901" height="853" alt="Screenshot 2026-03-20 210314" src="https://github.com/user-attachments/assets/6011d8b2-3fdb-4d7e-a45d-43d1232c5982" />
-<img width="1903" height="850" alt="Screenshot 2026-03-20 210207" src="https://github.com/user-attachments/assets/9b6c50db-6a97-4347-b4c1-8b5bc5db9242" />
 <img width="1901" height="846" alt="Screenshot 2026-03-20 210135" src="https://github.com/user-attachments/assets/b1e77621-3d8c-4766-aea0-94deb5ed5d53" />
+<img width="1903" height="850" alt="Screenshot 2026-03-20 210207" src="https://github.com/user-attachments/assets/9b6c50db-6a97-4347-b4c1-8b5bc5db9242" />
+<img width="1901" height="853" alt="Screenshot 2026-03-20 210314" src="https://github.com/user-attachments/assets/6011d8b2-3fdb-4d7e-a45d-43d1232c5982" />
 
 ▶️ How to Run
 
